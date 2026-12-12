@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F2ECE1"/>
+  <circle cx="400" cy="300" r="210" fill="#FAF8F4" stroke="#E2D8C8" stroke-width="2"/>
+  <ellipse cx="400" cy="395" rx="150" ry="34" fill="#E8DEC9"/>
+  <path d="M290 245 H510 L490 365 C486 388 465 402 440 402 H360 C335 402 314 388 310 365 Z" fill="#FFFFFF" stroke="#8C6A4A" stroke-width="4"/>
+  <path d="M507 265 C542 265 554 295 544 322 C536 344 514 348 494 344" stroke="#8C6A4A" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="400" cy="245" rx="110" ry="22" fill="#D5B895" stroke="#8C6A4A" stroke-width="3"/>
+  <path d="M372 245 C382 233 418 233 428 245 C418 256 382 256 372 245 Z" fill="#FAF8F4"/>
+  <path d="M362 195 C354 176 370 162 362 142" stroke="#B69E85" stroke-width="3" stroke-linecap="round"/>
+  <path d="M400 188 C392 168 408 154 400 134" stroke="#B69E85" stroke-width="3" stroke-linecap="round"/>
+  <path d="M438 195 C430 176 446 162 438 142" stroke="#B69E85" stroke-width="3" stroke-linecap="round"/>
+  <text x="400" y="485" text-anchor="middle" fill="#8C6A4A" font-family="Georgia, serif" font-size="22" letter-spacing="4">DECAF OAT LATTE</text>
+</svg>

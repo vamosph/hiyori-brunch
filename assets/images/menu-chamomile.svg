@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#EFF2EC"/>
+  <circle cx="400" cy="300" r="210" fill="#FAF8F4" stroke="#D8E0D3" stroke-width="2"/>
+  <ellipse cx="400" cy="400" rx="155" ry="30" fill="#E3E8DF"/>
+  <path d="M300 255 C300 218 335 198 400 198 C465 198 500 218 500 255 L490 365 C486 388 465 402 440 402 H360 C335 402 314 388 310 365 Z" fill="#FFFFFF" stroke="#58725B" stroke-width="4"/>
+  <path d="M312 288 H488 L480 360 C477 378 460 390 438 390 H362 C340 390 323 378 320 360 Z" fill="#EFE0A8" opacity="0.72"/>
+  <path d="M300 272 C264 268 248 292 260 322 C270 345 294 352 311 348" stroke="#58725B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M500 276 C534 274 550 296 544 326 C539 346 516 356 492 350" stroke="#58725B" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="400" cy="188" r="14" fill="#FAF8F4" stroke="#58725B" stroke-width="3.5"/>
+  <circle cx="380" cy="332" r="10" fill="#FAF8F4" stroke="#C5A34E" stroke-width="2.5"/>
+  <circle cx="422" cy="346" r="8" fill="#FAF8F4" stroke="#C5A34E" stroke-width="2.5"/>
+  <text x="400" y="485" text-anchor="middle" fill="#58725B" font-family="Georgia, serif" font-size="22" letter-spacing="4">CHAMOMILE HERBAL TEA</text>
+</svg>
