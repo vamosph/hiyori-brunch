@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日和食室 Hiyori｜晨光早午餐 × 精品咖啡</title>
+  <meta
+    name="description"
+    content="隱身台北青田街的明亮系早午餐與精品咖啡廳，提供天然發酵酸種麵包、手作昭和甜點與自家烘焙義式咖啡。"
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FAF8F4' stroke='%238C6A4A' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%238C6A4A'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="brand" aria-label="日和食室首頁">
+        <span class="brand__zh">日和食室</span>
+        <span class="brand__en">Hiyori Pantry</span>
+      </a>
+
+      <nav aria-label="主導覽列">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#today">今日推薦</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#menu">電子菜單</a></li>
+          <li><a href="#info">店鋪資訊</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn--primary btn--sm" data-open-reservation>
+          線上訂位
+        </button>
+        <button
+          type="button"
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-label="切換導覽選單"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="hero__badge">
+            <span class="hero__badge-dot" aria-hidden="true"></span>
+            今日早午餐 08:30 準時出爐
+          </span>
+          <h1 class="hero__title">
+            晨光裡的慢食時光，<br />為日常留一席空白。
+          </h1>
+          <p class="hero__subtitle">
+            在青田街的靜謐樹影下，以天然魯邦種發酵的溫熱酸種麵包、在地小農放牧蛋料理，配上一杯清透柔順的自家烘焙精品咖啡，陪你好好度過每一個上午。
+          </p>
+          <div class="hero__cta">
+            <a href="#menu" class="btn btn--primary">瀏覽電子菜單</a>
+            <button type="button" class="btn btn--secondary" data-open-reservation>
+              預約今日座位
+            </button>
+          </div>
+
+          <div class="hero__meta">
+            <div class="hero__meta-item">
+              <span class="hero__meta-label">營業時間</span>
+              <span class="hero__meta-value">週二至週日 08:30 – 17:00</span>
+            </div>
+            <div class="hero__meta-item">
+              <span class="hero__meta-label">巷弄地址</span>
+              <span class="hero__meta-value">台北市大安區青田街 12 巷 8 號</span>
+            </div>
+            <div class="hero__meta-item">
+              <span class="hero__meta-label">空間氛圍</span>
+              <span class="hero__meta-value">免費 Wi-Fi · 寵物友善 · 免服務費</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__image-wrap">
+            <img
+              src="./assets/images/hero-brunch.jpg"
+              alt="晨光照映下的日和食室木桌，擺放著酸種酪梨水波蛋早午餐與冰手沖咖啡"
+            />
+          </div>
+          <div class="hero__floating-card">
+            <div class="hero__floating-title">SEASONAL NOTE</div>
+            <div class="hero__floating-text">冬季限定 · 黑松露野菇酸種盤登場</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Today's Picks -->
+    <section id="today" class="section picks">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">TODAY'S PICKS</span>
+          <h2 class="section-title">主廚與咖啡師的今日推薦</h2>
+          <p class="section-desc">
+            挑選早晨最適合喚醒味蕾的三道人氣組合，點擊卡片可查看完整食材與風味筆記。
+          </p>
+        </div>
+
+        <div id="today-grid" class="picks__grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Brand Story -->
+    <section id="story" class="section">
+      <div class="container story__grid">
+        <div class="story__media">
+          <img
+            src="./assets/images/story-cafe.jpg"
+            alt="日和食室奶油白與淺橡木色調的明亮咖啡廳空間"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="story__content">
+          <div class="section-header" style="margin-bottom: 4px;">
+            <span class="eyebrow">OUR STORY</span>
+            <h2 class="section-title">把時間交還給食物與光影</h2>
+          </div>
+
+          <div class="story__paragraphs">
+            <p>
+              「日和食室 Hiyori Pantry」誕生於一個想好好吃頓早餐的念頭。我們把老宅窗格打開，引進台北早晨最溫柔的日光，並以奶油白灰泥牆與溫潤淺橡木，打造出能讓人放慢呼吸的食室角落。
+            </p>
+            <p>
+              廚房團隊每日清晨五點起揉製酸種麵糰，堅持不添加改良劑；飲品吧台則以淺中焙配方豆為核心，調和出與鹹食早午餐最合拍的明亮酸質與堅果甜感，讓每一口都輕盈無負擔。
+            </p>
+          </div>
+
+          <div class="story__pillars">
+            <div class="pillar">
+              <div class="pillar__title">在地小農契作</div>
+              <div class="pillar__text">選用苗栗放牧紅殼蛋與大溪有機芽菜，吃出食材原味。</div>
+            </div>
+            <div class="pillar">
+              <div class="pillar__title">48 小時發酵</div>
+              <div class="pillar__text">低溫慢發酵酸種吐司，外皮酥脆、內裡濕潤帶麥香。</div>
+            </div>
+            <div class="pillar">
+              <div class="pillar__title">自家淺中焙</div>
+              <div class="pillar__text">每週新鮮烘豆，提供燕麥奶與低因咖啡友善替換。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Digital Menu -->
+    <section id="menu" class="section menu-section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">DIGITAL MENU</span>
+          <h2 class="section-title">日和食室・電子菜單</h2>
+          <p class="section-desc">
+            自由切換餐點分類，並可複選飲食標籤或輸入關鍵字篩選，點擊餐點卡片可檢視詳細過敏原與風味說明。
+          </p>
+        </div>
+
+        <div class="menu-controls" aria-label="菜單篩選工具列">
+          <div class="menu-controls__top">
+            <div id="category-tabs" class="category-tabs" role="tablist" aria-label="餐點分類"></div>
+
+            <div class="menu-search">
+              <svg class="menu-search__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="menu-search-input"
+                class="menu-search__input"
+                placeholder="搜尋餐點或食材（如：酪梨、抹茶）"
+                aria-label="搜尋餐點或食材"
+              />
+            </div>
+          </div>
+
+          <div class="menu-controls__bottom">
+            <div id="tag-filters" class="tag-filters" role="group" aria-label="飲食標籤篩選">
+              <span class="tag-filters__label">標籤篩選：</span>
+              <button type="button" class="filter-chip" data-tag="signature" aria-pressed="false">
+                ★ 招牌推薦
+              </button>
+              <button type="button" class="filter-chip" data-tag="vegetarian" aria-pressed="false">
+                🌿 蛋奶素
+              </button>
+              <button type="button" class="filter-chip" data-tag="decaf" aria-pressed="false">
+                🌙 無咖啡因
+              </button>
+            </div>
+
+            <div class="menu-result-info">
+              <span id="menu-count">顯示 12 / 12 道餐點</span>
+              <button type="button" id="reset-filters-btn" class="reset-btn" hidden>
+                清除篩選
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="menu-grid" class="menu-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer id="info" class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="brand">
+            <span class="brand__zh">日和食室</span>
+            <span class="brand__en">Hiyori Pantry</span>
+          </div>
+          <p class="footer__brand-desc">
+            晨光裡的慢食早午餐與精品咖啡角落。平日不限時，假日客滿時用餐時間為 120 分鐘。
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">營業與交通</h3>
+          <ul class="footer__list">
+            <li>地址：台北市大安區青田街 12 巷 8 號 1 樓</li>
+            <li>時間：週二至週日 08:30 – 17:00（週一公休）</li>
+            <li>電話：(02) 2391-0812（例示電話）</li>
+            <li>捷運：東門站 5 號出口步行約 7 分鐘</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">快速導覽</h3>
+          <ul class="footer__list">
+            <li><a href="#today">今日推薦菜單</a></li>
+            <li><a href="#story">品牌故事與食材堅持</a></li>
+            <li><a href="#menu">互動式電子菜單</a></li>
+            <li>
+              <button type="button" class="reset-btn" data-open-reservation>
+                立即開啟線上訂位模擬 →
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 日和食室 Hiyori Pantry. 本站為靜態展示示範網站。</span>
+        <span>Hosted cleanly on GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dish Detail Modal -->
+  <div id="dish-modal-backdrop" class="modal-backdrop" aria-hidden="true">
+    <div
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="dish-modal-title"
+    >
+      <button type="button" class="modal__close" data-close-modal aria-label="關閉餐點介紹">
+        ✕
+      </button>
+      <div class="dish-modal__img">
+        <img id="dish-modal-img" src="" alt="" />
+      </div>
+      <div class="dish-modal__body">
+        <div id="dish-modal-tags" class="menu-card__tags"></div>
+        <div class="dish-modal__meta">
+          <h3 id="dish-modal-title" class="dish-modal__title"></h3>
+          <span id="dish-modal-price" class="dish-modal__price"></span>
+        </div>
+        <p id="dish-modal-story" class="dish-modal__story"></p>
+        <div class="dish-modal__info-box">
+          <div><strong>主要食材：</strong><span id="dish-modal-ingredients"></span></div>
+          <div><strong>過敏原標示：</strong><span id="dish-modal-allergens"></span></div>
+          <div><strong>主廚搭配建議：</strong><span id="dish-modal-pairing"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reservation Modal (Pure Frontend Demo) -->
+  <div id="reservation-modal-backdrop" class="modal-backdrop" aria-hidden="true">
+    <div
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="res-modal-title"
+    >
+      <button type="button" class="modal__close" data-close-modal aria-label="關閉訂位視窗">
+        ✕
+      </button>
+
+      <div class="res-modal__body">
+        <div id="res-form-view">
+          <div class="res-modal__header">
+            <h3 id="res-modal-title" class="res-modal__title">預約晨光座位</h3>
+            <p class="res-modal__sub">
+              開放 14 天內線上訂位，送出後將即時顯示預約確認畫面（純前端展示）。
+            </p>
+          </div>
+
+          <form id="reservation-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="res-date">預約日期</label>
+                <input type="date" id="res-date" class="form-input" required />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="res-guests">用餐人數</label>
+                <select id="res-guests" class="form-select">
+                  <option value="1 位">1 位（吧台或雙人桌）</option>
+                  <option value="2 位" selected>2 位</option>
+                  <option value="3 位">3 位</option>
+                  <option value="4 位">4 位</option>
+                  <option value="5 位">5 位</option>
+                  <option value="6 位">6 位（木質長桌）</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field--full">
+                <span class="form-label">預約時段</span>
+                <div id="time-slots" class="time-slots" role="radiogroup" aria-label="預約時段">
+                  <button type="button" class="time-slot is-selected" data-time="09:00">09:00</button>
+                  <button type="button" class="time-slot" data-time="10:30">10:30</button>
+                  <button type="button" class="time-slot" data-time="12:00">12:00</button>
+                  <button type="button" class="time-slot" data-time="13:30">13:30</button>
+                  <button type="button" class="time-slot" data-time="15:00">15:00</button>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="res-name">聯絡人姓名</label>
+                <input type="text" id="res-name" class="form-input" placeholder="例如：林小姐" required />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="res-phone">聯絡電話</label>
+                <input type="tel" id="res-phone" class="form-input" placeholder="0912-345-678" required />
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="res-seat">座位偏好</label>
+                <select id="res-seat" class="form-select">
+                  <option value="不指定座位">不指定（由現場安排最快入座）</option>
+                  <option value="窗邊自然光區">窗邊自然光區</option>
+                  <option value="吧台單人席">咖啡吧台區</option>
+                  <option value="木質長桌區">木質長桌區</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="res-note">備註（選填）</label>
+                <textarea id="res-note" class="form-textarea" rows="2" placeholder="飲食忌口、嬰兒座椅或慶生需求"></textarea>
+              </div>
+
+              <div class="form-field form-field--full">
+                <div id="res-error" class="form-error" role="alert"></div>
+                <button type="submit" class="btn btn--primary" style="width: 100%;">
+                  確認預約座位
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <div id="res-success-view" class="res-success" hidden>
+          <div class="res-success__icon" aria-hidden="true">✓</div>
+          <h3 class="res-modal__title">預約已成立，期待與您見面</h3>
+          <p class="res-modal__sub">座位將為您保留 10 分鐘，若有異動歡迎隨時告知。</p>
+
+          <div id="res-summary-card" class="res-success__card"></div>
+
+          <span class="demo-pill">純前端互動展示模式・資料未上傳至遠端伺服器</span>
+
+          <div style="display: flex; gap: 10px; width: 100%; margin-top: 6px;">
+            <button type="button" id="res-another-btn" class="btn btn--secondary" style="flex: 1;">
+              再次修改/重填
+            </button>
+            <button type="button" class="btn btn--primary" data-close-modal style="flex: 1;">
+              完成並回到菜單
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./menu-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
